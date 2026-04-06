@@ -1,0 +1,74 @@
+:root {
+  color: #102031;
+  background:
+    radial-gradient(circle at top, #ffffff 0%, #edf3f8 44%, #e4ebf3 100%);
+  font-family:
+    'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --background: rgba(244, 248, 252, 0.78);
+  --foreground: #102031;
+  --card: rgba(255, 255, 255, 0.64);
+  --card-foreground: #102031;
+  --primary: #214e93;
+  --primary-foreground: #f8fbff;
+  --secondary: rgba(255, 255, 255, 0.58);
+  --secondary-foreground: #17304a;
+  --muted: rgba(255, 255, 255, 0.58);
+  --muted-foreground: #667387;
+  --border: rgba(255, 255, 255, 0.72);
+  --input: rgba(255, 255, 255, 0.82);
+  --ring: rgba(33, 78, 147, 0.24);
+  --radius: 28px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.95), transparent 22%),
+    radial-gradient(circle at 84% 16%, rgba(186, 209, 255, 0.54), transparent 18%),
+    radial-gradient(circle at 50% 100%, rgba(216, 228, 241, 0.6), transparent 28%);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+canvas,
+video {
+  border-radius: inherit;
+}
+
+#root {
+  min-height: 100vh;
+  position: relative;
+}
